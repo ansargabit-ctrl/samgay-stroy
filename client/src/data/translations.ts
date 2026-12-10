@@ -17,7 +17,7 @@ export const translations = {
       title1: 'WE BUILD',
       title2: 'WHAT',
       title3: 'ENDURES',
-      description: 'A 100% Kazakhstan construction company with 100+ employees, its own production base, and a Category II license for all construction and installation works since 2009.',
+      description: 'A 100% Kazakhstani construction company with 100+ employees, its own production base and, since 2009, a Category II license for all construction and installation works.',
       servicesBtn: 'Our services',
       projectsBtn: 'View projects',
       statFounded: 'Founded',
@@ -29,7 +29,7 @@ export const translations = {
     sections: {
       licensedWork: 'Licensed work',
       sixCategories: 'Six licensed service categories',
-      sixCategoriesDesc: 'All covered under our Category II construction license — spanning engineering networks, roads, structures, pipelines, and industrial infrastructure.',
+      sixCategoriesDesc: 'All are covered by our Category II construction license, spanning engineering networks, roads, structures, pipelines, and industrial infrastructure.',
       fullScope: 'Full License Scope',
       portfolio: 'Portfolio',
       selectedProjects: 'Selected projects',
@@ -49,7 +49,7 @@ export const translations = {
       categoryLicense: 'Category II License',
       issuedBin: 'Issued: 26.03.2024 · BIN: 090340019007',
       companyHighlights: [
-        'Founded in 2009 as a 100% local Kazakhstan construction company.',
+        'Founded in 2009 as a 100% local Kazakhstani construction company.',
         'More than 100 employees across construction, production and site delivery.',
       ],
       hsePrinciples: [
@@ -62,7 +62,7 @@ export const translations = {
     // Services
     services: {
       hero: 'Services & License Scope',
-      heroDesc: 'All activities are covered under License 15-GSL №001485-1 (Category II) issued by the Akimat of Astana city.',
+      heroDesc: 'All activities are covered under License 15-GSL №001485-1 (Category II) issued by the Akimat of Astana.',
       licensed: 'Licensed Expertise',
       licensePanel: 'Official License Details',
       verified: 'Verified',
@@ -77,7 +77,7 @@ export const translations = {
         category: 'Category',
         bin: 'BIN',
         regOffice: 'Registered office',
-        regOfficeVal: '99 Maresev St, Office 419, Aktobe, Aktobe Region',
+        regOfficeVal: '99 Maresyev St, Office 419, Aktobe, Aktobe Region',
       },
       scopes: [
         {
@@ -92,7 +92,7 @@ export const translations = {
         },
         {
           title: 'Roads, Railways and Airfields',
-          summary: 'Transport infrastructure works from local streets to higher category roads.',
+          summary: 'Transport infrastructure works from local streets to higher-category roads.',
           items: [
             'Road bases, surfacing, protection structures and road equipment',
             'Roads of I to V technical category and city arterial streets',
@@ -145,15 +145,15 @@ export const translations = {
     // Projects page
     projects: {
       hero: 'Built by Samgau',
-      heroSub: 'Nine major industrial & engineering projects. Hydrometallurgical complex, a hydrogen production unit, pipeline networks, drilling rigs, and mechanical overhauls across Kazakhstan.',
+      heroSub: 'Nine major industrial and engineering projects across Kazakhstan: a hydrometallurgical complex, a hydrogen production unit, pipeline networks, drilling rigs and mechanical overhauls.',
       chronicle: 'Project Chronicle',
       stories: 'Projects',
       scrollExplore: 'Scroll to explore',
-      clickDetails: 'Click any project to view full case study & photos',
+      clickDetails: 'Click any project to view the full case study and photos',
       viewCaseStudy: 'View Project Details',
       closeModal: 'Close',
       galleryTitle: 'Site Operations & Equipment Photo Gallery',
-      gallerySubtitle: 'Every photo from our active construction sites, drilling rigs, and industrial overhauls.',
+      gallerySubtitle: 'Photos from our active construction sites, drilling rigs, and industrial overhauls.',
       photoCount: '20 Field Photos',
       filterAll: 'All projects',
       moreProjects: 'More Projects Underway',
@@ -186,13 +186,13 @@ export const translations = {
     about: {
       ourStory: 'Our Story',
       title: 'About Samgau Stroy-Group',
-      desc: 'A Kazakhstan construction company licensed for Category II construction and installation works, with registered office in Aktobe, operations office in Astana and production base in Shymkent.',
+      desc: 'A Kazakhstan construction company licensed for Category II construction and installation works, with its registered office in Aktobe, an operations office in Astana and a production base in Shymkent.',
       cat2: 'Category II License',
       cat2Desc: 'Licensed since 13.10.2009 — reissued 26.03.2024 — for the full scope of construction, reconstruction, installation and commissioning works across Kazakhstan.',
       threeLocations: 'Three Locations',
-      threeLocationsDesc: 'Legal address: 99 Maresev St, Office 419, Aktobe, Aktobe Region. Operations base: Temirlan hwy 18/6, Turan district, Shymkent.',
+      threeLocationsDesc: 'Legal address: 99 Maresyev St, Office 419, Aktobe, Aktobe Region. Operations base: Temirlan hwy 18/6, Turan district, Shymkent.',
       local: '100% Local Company',
-      localDesc: 'Fully Kazakhstan-incorporated with 100+ employees across construction, production, and on-site delivery. Founded 2009, Aktobe.',
+      localDesc: 'Fully Kazakhstan-incorporated with 100+ employees across construction, production, and on-site delivery. Founded in 2009 in Aktobe.',
       values: 'Core Values',
       whatDrives: 'What Drives Us',
       precision: 'Precision',
@@ -200,7 +200,7 @@ export const translations = {
       responsiveness: 'Responsiveness',
       responsivenessDesc: 'Fast coordination between office planning, production base and site teams across Kazakhstan.',
       accountability: 'Accountability',
-      accountabilityDesc: 'Work aligned to licensed categories, documented approvals and measurable delivery.',
+      accountabilityDesc: 'Work aligned with our licensed categories, documented approvals and measurable delivery.',
       highlights: 'Company Highlights',
       history: 'History',
       timeline: 'Company Timeline',
@@ -209,10 +209,10 @@ export const translations = {
       clients: 'Clients',
       clientsTitle: 'Key Industry Clients',
       timelineData: [
-        { label: 'Company Founded in Aktobe', desc: 'TOO Samgau Stroy-Group established as a 100% Kazakhstan-local construction company. Category II license first issued 13.10.2009.' },
+        { label: 'Company Founded in Aktobe', desc: 'TOO Samgau Stroy-Group established as a 100% local Kazakhstani construction company. Category II license first issued 13.10.2009.' },
         { label: 'Bozoy Compressor Station Pipeline', desc: 'Delivered water pipeline works for the reconstruction of the Bozoy compressor station for TOO DO KNISG.' },
         { label: 'Multi-Client Expansion (KMK, Air Liquide, WDC, MIMAS)', desc: 'Expanded operations into major industrial projects, gas infrastructure, track heater overhauls, deep drilling, and underground utility networks.' },
-        { label: 'License Renewed · EHMK & Aktobe TPP Overhauls', desc: 'License reissued as 15-GSL №001485-1 (Category II). Undertook construction at Yertis Hydrometallurgical Plant (EHMK) and chemical water treatment building overhaul at Aktobe TPP.' }
+        { label: 'License Renewed · EHMK & Aktobe TPP Overhauls', desc: 'License reissued as 15-GSL №001485-1 (Category II). Construction at the Yertis Hydrometallurgical Plant (EHMK) and the overhaul of the chemical water treatment building at Aktobe TPP.' }
       ]
     },
     // Team page
@@ -258,13 +258,13 @@ export const translations = {
     contact: {
       getInTouch: 'Get in touch',
       title: 'Start Your Project',
-      desc: 'Send project specifications, site location and requirements. We review scope against licensed categories and respond with next steps.',
+      desc: 'Send project specifications, site location and requirements. We check the scope against our licensed categories and reply with the next steps.',
       reachUs: 'Reach Us Directly',
       contactDetails: 'Contact Details',
       email: 'Email',
       emailNote: 'We respond within 48 hours',
       regOffice: 'Legal Address',
-      regOfficeValue: '99 Maresev St, Office 419, Aktobe, Aktobe Region, Kazakhstan',
+      regOfficeValue: '99 Maresyev St, Office 419, Aktobe, Aktobe Region, Kazakhstan',
       headquartersNote: 'Legal Headquarters',
       prodBase: 'Production Base',
       prodBaseValue: 'Temirlan hwy 18/6, Turan district, Shymkent',
@@ -283,7 +283,7 @@ export const translations = {
       projectDetails: 'Project Details',
       detailsPlaceholder: 'Describe scope, site location, timeline, and key requirements...',
       sendBtn: 'Send Inquiry',
-      responseNote: 'We respond within 48 business hours with feasibility and next steps.',
+      responseNote: 'We respond within 48 business hours with a feasibility check and the next steps.',
       successTitle: 'Inquiry Sent!',
       successDesc: 'We\'ll review your project details and get back to you within 48 hours.',
       scopeOptions: [
@@ -298,7 +298,7 @@ export const translations = {
     },
     // Footer
     footer: {
-      description: 'A 100% local Kazakhstan construction company licensed for Category II construction and installation works across the country.',
+      description: 'A 100% local Kazakhstani construction company licensed for Category II construction and installation works across the country.',
       regOffice: 'Legal Address',
       prodBase: 'Production Base',
       services: 'Services',
@@ -322,7 +322,7 @@ export const translations = {
     splash: {
       chooseLanguage: 'Choose your language',
       continue: 'Continue',
-      changeAnytime: 'You can change this anytime from the navigation bar',
+      changeAnytime: 'You can change this at any time in the navigation bar',
     },
   },
 
@@ -356,7 +356,7 @@ export const translations = {
     sections: {
       licensedWork: 'Лицензированные виды работ',
       sixCategories: 'Шесть лицензированных категорий',
-      sixCategoriesDesc: 'Все работы охвачены лицензией II категории — инженерные сети, дороги, конструкции, трубопроводы и промышленная инфраструктура.',
+      sixCategoriesDesc: 'Все работы выполняются по лицензии II категории: инженерные сети, дороги, конструкции, трубопроводы и промышленная инфраструктура.',
       fullScope: 'Полный перечень лицензии',
       portfolio: 'Портфолио',
       selectedProjects: 'Избранные проекты',
@@ -364,7 +364,7 @@ export const translations = {
       safetyFirst: 'Безопасность прежде всего',
       hseTitle: 'Обязательства по ОТиПБ',
       hseDesc: 'Охрана здоровья, промышленная безопасность и охрана окружающей среды — неотъемлемая часть каждого нашего проекта.',
-      clientExp: 'Клиентский опыт',
+      clientExp: 'Заказчики',
       trustedBy: 'Нам доверяют лидеры отрасли',
       readyToBuild: 'Готовы строить?',
       readyDesc: 'Отправьте технические характеристики, местоположение объекта и сроки. Мы ответим в течение 48 часов.',
@@ -373,7 +373,7 @@ export const translations = {
     // Services
     services: {
       hero: 'Услуги и область лицензии',
-      heroDesc: 'Все виды деятельности охвачены Лицензией 15-ГСЛ №001485-1 (II категория), выданной Акиматом города Астаны.',
+      heroDesc: 'Все виды деятельности осуществляются по лицензии 15-ГСЛ №001485-1 (II категория), выданной акиматом города Астаны.',
       licensed: 'Лицензированная экспертиза',
       licensePanel: 'Официальные данные лицензии',
       verified: 'Проверено',
@@ -388,7 +388,7 @@ export const translations = {
         category: 'Категория',
         bin: 'БИН',
         regOffice: 'Юридический адрес',
-        regOfficeVal: 'Актюбинская область, г. Актобе, ул. Маресева 99, кабинет 419',
+        regOfficeVal: 'Актюбинская область, г. Актобе, ул. Маресьева, 99, кабинет 419',
       },
       scopes: [
         {
@@ -445,7 +445,7 @@ export const translations = {
           title: 'Линейные и промышленные объекты',
           summary: 'Специальное строительство и монтаж для сетевой инфраструктуры.',
           items: [
-            'Линии электропередач до 35 кВ, до 110 кВ и выше',
+            'Линии электропередачи до 35 кВ, до 110 кВ и выше',
             'Национальные и международные линии связи',
             'Стальные резервуары, сосуды под давлением и опасные хранилища',
             'Промысловые и магистральные нефте-, газо- и продуктопроводы',
@@ -456,7 +456,7 @@ export const translations = {
     // Projects
     projects: {
       hero: 'Построено Самгау',
-      heroSub: 'Девять крупных промышленных и инженерных объектов. Гидрометаллургический комбинат, установка производства водорода, трубопроводные сети, буровые комплексы, капитальный ремонт — по всему Казахстану.',
+      heroSub: 'Девять крупных промышленных и инженерных объектов по всему Казахстану: гидрометаллургический комбинат, установка производства водорода, трубопроводные сети, буровые комплексы и капитальный ремонт.',
       chronicle: 'Хроника проектов',
       stories: 'Объектов',
       scrollExplore: 'Прокрутите для просмотра',
@@ -501,29 +501,29 @@ export const translations = {
       cat2: 'Лицензия II категории',
       cat2Desc: 'Лицензирована с 13.10.2009 — переоформлена 26.03.2024 — на полный перечень строительных, реконструкционных, монтажных и пусконаладочных работ по Казахстану.',
       threeLocations: 'Три локации',
-      threeLocationsDesc: 'Юридический адрес: Актюбинская область, г. Актобе, ул. Маресева 99, кабинет 419. Производственная база: Шымкент, ш. Темірлан, 18/6, р-н Туран.',
+      threeLocationsDesc: 'Юридический адрес: Актюбинская область, г. Актобе, ул. Маресьева, 99, кабинет 419. Производственная база: Шымкент, ш. Темірлан, 18/6, р-н Туран.',
       local: '100% казахстанская компания',
-      localDesc: 'Зарегистрирована в Казахстане, более 100 сотрудников в сфере строительства, производства и объектных работ. Основана в 2009 году, Актобе.',
+      localDesc: 'Зарегистрирована в Казахстане, более 100 сотрудников в строительстве, производстве и работах на объектах. Основана в 2009 году в Актобе.',
       values: 'Ценности компании',
       whatDrives: 'Что нас движет',
       precision: 'Точность',
-      precisionDesc: 'Чёткий контроль объёма, тщательное планирование и практические инженерные решения на каждом объекте.',
+      precisionDesc: 'Чёткий контроль объёма работ, тщательное планирование и практические инженерные решения на каждом объекте.',
       responsiveness: 'Оперативность',
       responsivenessDesc: 'Быстрая координация между офисным планированием, производственной базой и полевыми командами по всему Казахстану.',
       accountability: 'Ответственность',
-      accountabilityDesc: 'Работа в соответствии с лицензионными категориями, задокументированными согласованиями и измеримыми результатами.',
+      accountabilityDesc: 'Работа строго в рамках лицензионных категорий, с оформленными согласованиями и измеримым результатом.',
       highlights: 'Ключевые факты',
       history: 'История',
       timeline: 'Хронология компании',
       officialDoc: 'Официальный документ',
       licenseRecord: 'Данные лицензии',
-      clients: 'Клиентский опыт',
+      clients: 'Заказчики',
       clientsTitle: 'Наши заказчики и партнеры',
       timelineData: [
         { label: 'Основание компании в Актобе', desc: 'Образование ТОО «Samgau Stroy-Group» как 100% казахстанской строительной компании. Первичное получение лицензии II категории 13.10.2009.' },
         { label: 'Водовод на КС «Бозой»', desc: 'Выполнение строительно-монтажных работ по водоводу для реконструкции компрессорной станции «Бозой» (ТОО «ДО КНИСГ»).' },
         { label: 'Расширение портфеля (КМК Мунай, Air Liquide, WDC, Мимаш)', desc: 'Реализация крупных промышленных проектов, объектов газоснабжения, капремонта подогревателей нефти, бурения скважин и наружных сетей.' },
-        { label: 'Переоформление лицензии · ЕГМК и Актюбинская ТЭЦ', desc: 'Обновление лицензии 15-ГСЛ №001485-1 (II категория). Строительные работы на Ертисском гидрометаллургическом комбинате и капремонт корпуса ХВО на ТЭЦ.' }
+        { label: 'Переоформление лицензии · ЕГМК и Актюбинская ТЭЦ', desc: 'Обновление лицензии 15-ГСЛ №001485-1 (II категория). Строительные работы на Ертисском гидрометаллургическом комбинате и капремонт корпуса ХВО на Актюбинской ТЭЦ.' }
       ]
     },
     // Team
@@ -549,7 +549,7 @@ export const translations = {
         {
           name: 'Б. М. Оразов',
           role: 'Операционный директор',
-          expertise: 'Планирование площадки, распределение ресурсов и сдача',
+          expertise: 'Планирование площадки, распределение ресурсов и сдача объектов',
           department: 'ОПЕРАЦИИ',
         },
         {
@@ -569,19 +569,19 @@ export const translations = {
     contact: {
       getInTouch: 'Связаться с нами',
       title: 'Начните ваш проект',
-      desc: 'Отправьте технические характеристики, местоположение объекта и требования. Мы проверим соответствие лицензионным категориям и ответим о следующих шагах.',
+      desc: 'Отправьте технические характеристики, местоположение объекта и требования. Мы проверим соответствие лицензионным категориям и сообщим о дальнейших шагах.',
       reachUs: 'Свяжитесь напрямую',
       contactDetails: 'Контактные данные',
       email: 'Эл. почта',
       emailNote: 'Отвечаем в течение 48 часов',
       regOffice: 'Юридический адрес',
-      regOfficeValue: 'Юр адрес Актюбинская область , г Актобе ул Маресева 99 кабинет 419',
+      regOfficeValue: 'Актюбинская область, г. Актобе, ул. Маресьева, 99, кабинет 419',
       headquartersNote: 'Головной офис',
       prodBase: 'Производственная база',
       prodBaseValue: 'Шымкент, ш. Темірлан, 18/6, р-н Туран',
       opsNote: 'Производственный объект',
       licenseRef: 'Реквизиты лицензии',
-      licenseCategoryValue: 'II · Все СМР работы',
+      licenseCategoryValue: 'II · Все виды СМР',
       inquiryForm: 'Форма запроса',
       sendInquiry: 'Отправить запрос',
       fullName: 'Полное имя',
@@ -594,7 +594,7 @@ export const translations = {
       projectDetails: 'Детали проекта',
       detailsPlaceholder: 'Опишите объём, местоположение, сроки и ключевые требования...',
       sendBtn: 'Отправить запрос',
-      responseNote: 'Мы ответим в течение 48 рабочих часов с оценкой выполнимости и следующими шагами.',
+      responseNote: 'Мы ответим в течение 48 рабочих часов: оценим возможность выполнения и предложим дальнейшие шаги.',
       successTitle: 'Запрос отправлен!',
       successDesc: 'Мы изучим детали вашего проекта и свяжемся с вами в течение 48 часов.',
       scopeOptions: [
@@ -650,22 +650,22 @@ export const translations = {
     // Hero
     hero: {
       tagline: 'Қазақстан · II санатты лицензия',
-      title1: 'БІЗ СОҒАМЫЗ',
-      title2: 'МӘҢГІ',
-      title3: 'САПАНЫ',
-      description: '100% қазақстандық құрылыс компаниясы, 100+ қызметкер, өз өндірістік базасы және 2009 жылдан бері II санатты лицензия.',
+      title1: 'БІЗ САЛАМЫЗ',
+      title2: 'БЕРІК',
+      title3: 'НЫСАНДАР',
+      description: '100% қазақстандық құрылыс компаниясы: 100-ден астам қызметкер, меншікті өндірістік база және 2009 жылдан бері барлық құрылыс-монтаждау жұмыстарына II санатты лицензия.',
       servicesBtn: 'Қызметтеріміз',
       projectsBtn: 'Жобаларды қарау',
       statFounded: 'Құрылған',
       statEmployees: 'Қызметкерлер',
       statLicense: 'Санаты',
-      statLocations: 'Орындар',
+      statLocations: 'Мекенжайлар',
     },
     // Sections
     sections: {
       licensedWork: 'Лицензияланған жұмыс түрлері',
       sixCategories: 'Алты лицензияланған санат',
-      sixCategoriesDesc: 'Барлық жұмыстар II санатты лицензиямен қамтылған — инженерлік желілер, жолдар, құрылымдар және инфрақұрылым.',
+      sixCategoriesDesc: 'Барлық жұмыстар II санатты лицензия аясында орындалады: инженерлік желілер, жолдар, құрылыстар, құбыржолдар және өнеркәсіптік инфрақұрылым.',
       fullScope: 'Лицензияның толық тізімі',
       portfolio: 'Портфолио',
       selectedProjects: 'Таңдаулы жобалар',
@@ -673,20 +673,20 @@ export const translations = {
       safetyFirst: 'Қауіпсіздік бірінші орында',
       hseTitle: 'Еңбекті қорғау міндеттемесі',
       hseDesc: 'Денсаулық, қауіпсіздік және қоршаған ортаны қорғау — біздің жобаларымыздың ажырамас бөлігі.',
-      clientExp: 'Тапсырыс беруші тәжірибесі',
-      trustedBy: 'Сала көшбасшылары сенім білдіреді',
+      clientExp: 'Тапсырыс берушілер',
+      trustedBy: 'Бізге сала көшбасшылары сенім артады',
       readyToBuild: 'Құрылысқа дайынсыз ба?',
-      readyDesc: 'Техникалық сипаттамаларыңызды, орналасқан жерін жіберіңіз. 48 сағат ішінде жауап береміз.',
+      readyDesc: 'Жобаның техникалық сипаттамасын, нысанның орналасқан жерін және мерзімін жіберіңіз. 48 сағат ішінде жауап береміз.',
       getInTouch: 'Байланысу',
     },
     // Services
     services: {
       hero: 'Қызметтер мен лицензия аясы',
-      heroDesc: 'Барлық қызмет түрі 15-ГСЛ №001485-1 (II санат) лицензиясымен қамтылған.',
+      heroDesc: 'Барлық қызмет түрлері Астана қаласының әкімдігі берген 15-ГСЛ №001485-1 (II санат) лицензиясы бойынша жүзеге асырылады.',
       licensed: 'Лицензияланған сараптама',
       licensePanel: 'Ресми лицензия деректері',
       verified: 'Тексерілді',
-      active: 'БЕЛСЕНДІ',
+      active: 'ҚОЛДАНЫСТА',
       what: 'Біз не сала аламыз',
       serviceCategories: 'Қызмет санаттары',
       licenseDocs: 'ЛИЦЕНЗИЯЛЫҚ ҚҰЖАТТАР',
@@ -697,27 +697,27 @@ export const translations = {
         category: 'Санаты',
         bin: 'БСН',
         regOffice: 'Заңды мекенжайы',
-        regOfficeVal: 'Ақтөбе облысы, Ақтөбе қ., Маресев көшесі 99, 419 каб.',
+        regOfficeVal: 'Ақтөбе облысы, Ақтөбе қ., Маресьев көшесі, 99, 419 каб.',
       },
       scopes: [
         {
           title: 'Инженерлік желілер',
           summary: 'Инженерлік жүйелерді күрделі жөндеу және қайта жаңарту.',
           items: [
-            'Сумен жабдықтау, жылу, кәріз және жаңбыр суы желілері',
+            'Суық және ыстық сумен жабдықтау, жылумен жабдықтау, кәріз және нөсер кәрізі желілері',
             'Ішкі су құбыры, жылыту және кәріз жүйелері',
             'Электрмен жабдықтау, сыртқы және ішкі жарықтандыру',
             'Жоғары, орташа және төмен қысымды газ жүйелері',
           ]
         },
         {
-          title: 'Автомобиль, темір жолдар мен аэродромдар',
+          title: 'Автомобиль жолдары, темір жолдар және аэродромдар',
           summary: 'Көлік инфрақұрылымының құрылысы.',
           items: [
             'Жол негіздері, жабындары, қорғау құрылыстары',
             'I-V техникалық санаттағы автомобиль жолдары',
             'Ұшу-қону жолақтарының негіздері мен жабындары',
-            'Теміржол жолдарының негіздері мен үстіңгі құрылысы',
+            'Темір жол негіздері мен үстіңгі құрылысы',
           ]
         },
         {
@@ -732,21 +732,21 @@ export const translations = {
         },
         {
           title: 'Жер және іргетас жұмыстары',
-          summary: 'Топырақ пен негіздерді дайындаудағы арнайы жұмыстар.',
+          summary: 'Топырақтағы арнайы жұмыстар және негіздерді дайындау.',
           items: [
             'Топырақтағы бұрғылау жұмыстары',
             'Іргетастар мен негіздерді орнату',
-            'Суасты-техникалық жұмыстар мен теңіз шельфі жұмыстары',
+            'Су асты техникалық жұмыстары және теңіз шельфіндегі жұмыстар',
             'Шахта және тоннель жұмыстары',
           ]
         },
         {
           title: 'Көтергіш конструкциялар',
-          summary: 'Ғимараттардың қаңқалары мен азаматтық құрылымдар.',
+          summary: 'Ғимарат қаңқалары, қоршау және азаматтық конструкциялар.',
           items: [
             'Монолитті, құрама бетон және темірбетон конструкциялар',
-            'Тас қалау, қалқалар, ойықтар мен шатыр жұмыстары',
-            'Металл конструкциялар, мұнаралар, түтін мұнаралары',
+            'Қабырғалар мен қалқаларды тас қалау, ойықтар және шатыр жұмыстары',
+            'Металл конструкциялар, мұнаралар, түтін құбырлары',
             'Көпірлер, эстакадалар, тоннельдер',
           ]
         },
@@ -754,10 +754,10 @@ export const translations = {
           title: 'Желілік және өнеркәсіптік нысандар',
           summary: 'Желілік инфрақұрылымға арналған арнайы құрылыс.',
           items: [
-            '35 кВ, 110 кВ дейін және жоғары электр беру желілері',
+            '35 кВ-қа дейінгі, 110 кВ-қа дейінгі және одан жоғары электр беру желілері',
             'Ұлттық және халықаралық байланыс желілері',
             'Болат резервуарлар, қысымды ыдыстар',
-            'Мұнай, газ және өнім құбырлары',
+            'Кәсіпшілік және магистральдық мұнай, газ және мұнай өнімдері құбырлары',
           ]
         }
       ]
@@ -765,21 +765,21 @@ export const translations = {
     // Projects
     projects: {
       hero: 'Самғау салған нысандар',
-      heroSub: 'Тоғыз ірі өнеркәсіптік және инженерлік нысандар. Гидрометаллургиялық кешен, сутегі өндіру қондырғысы, құбыр желілері, бұрғылау кешендері.',
+      heroSub: 'Қазақстан бойынша тоғыз ірі өнеркәсіптік және инженерлік нысан: гидрометаллургиялық кешен, сутегі өндіру қондырғысы, құбыр желілері, бұрғылау кешендері және күрделі жөндеу.',
       chronicle: 'Жобалар жылнамасы',
       stories: 'Нысандар',
       scrollExplore: 'Қарау үшін айналдырыңыз',
-      clickDetails: 'Толық сипаттама мен фотоны көру үшін толық басыңыз',
+      clickDetails: 'Толық сипаттама мен фотосуреттерді көру үшін кез келген жобаны басыңыз',
       viewCaseStudy: 'Жоба туралы толығырақ',
       closeModal: 'Жабу',
       galleryTitle: 'Құрылыс нысандары мен техника фотогалереясы',
-      gallerySubtitle: 'Құрылыс алаңдарынан, бұрғылау кешендерінен 20 шынайы фотосурет.',
+      gallerySubtitle: 'Құрылыс алаңдарынан, бұрғылау кешендерінен және өнеркәсіптік нысандардан 20 шынайы фотосурет.',
       photoCount: '20 шынайы фотосурет',
       filterAll: 'Барлық жобалар',
       moreProjects: 'Жаңа жобалар орындалуда',
       yourNext: 'Сіздің нысаныңыз келесі болуы мүмкін',
-      yourNextDesc: 'Қазақстан бойынша II санатты лицензияланған құрылыс-монтаждау жұмыстарын орындаймыз. ТЗ жіберіңіз — 48 сағат ішінде жауап береміз.',
-      startConvo: 'Диалогты бастау',
+      yourNextDesc: 'Қазақстан бойынша II санатты лицензиямен құрылыс-монтаждау жұмыстарын орындаймыз. Техникалық тапсырманы жіберіңіз — 48 сағат ішінде жауап береміз.',
+      startConvo: 'Сөйлесуді бастау',
       inquireSimilar: 'Ұқсас жобаны сұрау',
       client: 'Тапсырыс беруші',
       location: 'Нысан',
@@ -790,7 +790,7 @@ export const translations = {
       photoGalleryTitle: 'Нысанның фотогалереясы',
       videosTitle: 'Нысаннан бейнежазбалар',
       videosSubtitle: 'Біздің бригадалар құрылыс алаңында түсірген бейнелер.',
-      backToProjects: 'Жобаларға қайта оралу',
+      backToProjects: 'Жобаларға оралу',
       nextProject: 'Келесі жоба',
       prevProject: 'Алдыңғы жоба',
       categories: {
@@ -808,31 +808,31 @@ export const translations = {
       title: 'Самғау Строй-Груп компаниясы туралы',
       desc: 'II санатты құрылыс-монтаждау жұмыстарын орындауға лицензиясы бар қазақстандық құрылыс компаниясы.',
       cat2: 'II санатты лицензия',
-      cat2Desc: '2009 жылдан бері лицензияланған — 26.03.2024 қайта рәсімделген — Қазақстан бойынша құрылыс, монтаждау жұмыстарына.',
-      threeLocations: 'Үш орналасу орны',
-      threeLocationsDesc: 'Заңды мекенжайы: Ақтөбе қ., Маресев к-сі 99. Өндірістік база: Шымкент қ., Темірлан т-жолы, 18/6.',
+      cat2Desc: '2009 жылдан бері лицензиясы бар (26.03.2024 қайта рәсімделген): Қазақстан бойынша құрылыс, қайта жаңарту, монтаждау және іске қосу-баптау жұмыстарына.',
+      threeLocations: 'Үш мекенжай',
+      threeLocationsDesc: 'Заңды мекенжайы: Ақтөбе қ., Маресьев к-сі, 99, 419 каб. Өндірістік база: Шымкент қ., Темірлан тас жолы, 18/6, Тұран ауданы.',
       local: '100% қазақстандық компания',
-      localDesc: 'Қазақстанда тіркелген, құрылыс, өндіріс саласында 100+ қызметкер.',
+      localDesc: 'Қазақстанда тіркелген, құрылыс, өндіріс және нысандағы жұмыстар саласында 100-ден астам қызметкер. 2009 жылы Ақтөбеде құрылған.',
       values: 'Компания құндылықтары',
       whatDrives: 'Бізді не алға жылжытады',
       precision: 'Нақтылық',
-      precisionDesc: 'Әрбір нысанда көлемді анық бақылау, мұқият жоспарлау және инженерлік шешімдер.',
+      precisionDesc: 'Әр нысанда жұмыс көлемін нақты бақылау, мұқият жоспарлау және тиімді инженерлік шешімдер.',
       responsiveness: 'Жеделдік',
       responsivenessDesc: 'Офистік жоспарлау, өндірістік база мен далалық командалар арасындағы жылдам үйлестіру.',
       accountability: 'Жауапкершілік',
-      accountabilityDesc: 'Лицензиялық санаттарға, құжатталған келісімдерге және өлшенетін нәтижелерге сәйкес жұмыс.',
+      accountabilityDesc: 'Лицензиялық санаттар аясында, құжатталған келісімдермен және өлшенетін нәтижемен жұмыс істейміз.',
       highlights: 'Негізгі деректер',
       history: 'Тарихы',
       timeline: 'Компания хронологиясы',
       officialDoc: 'Ресми құжат',
       licenseRecord: 'Лицензия деректері',
-      clients: 'Тапсырыс беруші тәжірибесі',
+      clients: 'Тапсырыс берушілер',
       clientsTitle: 'Біздің тапсырыс берушілеріміз',
       timelineData: [
-        { label: 'Ақтөбеде компанияның құрылуы', desc: '«Samgau Stroy-Group» ЖШС құрылуы. 13.10.2009 бастапқы II санатты лицензия алу.' },
-        { label: '«Бозой» КС су құбыры', desc: '«Бозой» компрессорлық станциясын қайта жаңарту бойынша су құбыры жұмыстарын орындау.' },
-        { label: 'Портфельді кеңейту', desc: 'Ірі өнеркәсіптік жобаларды, газбен жабдықтау нысандарын, мұнай жылытқыштарын күрделі жөндеуді іске асыру.' },
-        { label: 'Лицензияны қайта рәсімдеу', desc: '15-ГСЛ №001485-1 лицензиясын жаңарту (II санат). Ертіс гидрометаллургия кешеніндегі құрылыс жұмыстары.' }
+        { label: 'Ақтөбеде компанияның құрылуы', desc: '«Samgau Stroy-Group» ЖШС 100% қазақстандық құрылыс компаниясы ретінде құрылды. II санатты лицензия алғаш рет 13.10.2009 берілді.' },
+        { label: '«Бозой» КС су құбыры', desc: '«Бозой» компрессорлық станциясын қайта жаңарту үшін су құбыры жұмыстары орындалды («ДО КНИСГ» ЖШС).' },
+        { label: 'Портфельді кеңейту', desc: 'Ірі өнеркәсіптік жобалар, газбен жабдықтау нысандары, мұнай жылытқыштарын күрделі жөндеу, ұңғыма бұрғылау және сыртқы желілер жұмыстары іске асырылды.' },
+        { label: 'Лицензияны қайта рәсімдеу', desc: '15-ГСЛ №001485-1 лицензиясы қайта рәсімделді (II санат). Ертіс гидрометаллургиялық комбинатындағы құрылыс жұмыстары және Ақтөбе ЖЭО-дағы химиялық су дайындау ғимаратын күрделі жөндеу.' }
       ]
     },
     // Team
@@ -858,7 +858,7 @@ export const translations = {
         {
           name: 'Б. М. Оразов',
           role: 'Операциялық директор',
-          expertise: 'Алаңды жоспарлау, ресурстарды бөлу және тапсыру',
+          expertise: 'Алаңды жоспарлау, ресурстарды бөлу және нысанды тапсыру',
           department: 'ОПЕРАЦИЯЛАР',
         },
         {
@@ -878,22 +878,22 @@ export const translations = {
     contact: {
       getInTouch: 'Байланысу',
       title: 'Жобаңызды бастаңыз',
-      desc: 'Техникалық сипаттамаларды, нысанның орналасқан жерін жіберіңіз. Лицензиялық санаттарға сәйкестігін тексеріп, келесі қадамдарды айтамыз.',
+      desc: 'Техникалық сипаттамаларды, нысанның орналасқан жерін жіберіңіз. Лицензиялық санаттарға сәйкестігін тексеріп, келесі қадамдарды хабарлаймыз.',
       reachUs: 'Тікелей хабарласыңыз',
       contactDetails: 'Байланыс деректері',
       email: 'Эл. пошта',
       emailNote: '48 сағат ішінде жауап береміз',
       regOffice: 'Заңды мекенжайы',
-      regOfficeValue: 'Ақтөбе облысы, Ақтөбе қ., Маресев көшесі 99, 419 каб.',
+      regOfficeValue: 'Ақтөбе облысы, Ақтөбе қ., Маресьев көшесі, 99, 419 каб.',
       headquartersNote: 'Бас офис',
       prodBase: 'Өндірістік база',
-      prodBaseValue: 'Шымкент, ш. Темірлан, 18/6, р-н Туран',
+      prodBaseValue: 'Шымкент қ., Темірлан тас жолы, 18/6, Тұран ауданы',
       opsNote: 'Өндірістік нысан',
       licenseRef: 'Лицензия деректемелері',
-      licenseCategoryValue: 'II · Барлық СМЖ жұмыстары',
+      licenseCategoryValue: 'II · Барлық құрылыс-монтаждау жұмыстары',
       inquiryForm: 'Сұраныс нысаны',
       sendInquiry: 'Сұраныс жіберу',
-      fullName: 'Толық аты-жөні',
+      fullName: 'Аты-жөні',
       namePlaceholder: 'Сіздің атыңыз',
       emailPlaceholder: 'your@email.com',
       phone: 'Телефон',
@@ -901,11 +901,11 @@ export const translations = {
       projectScope: 'Жұмыс түрі',
       selectScope: 'Жұмыс түрін таңдаңыз',
       projectDetails: 'Жоба мәліметтері',
-      detailsPlaceholder: 'Көлемін, орналасқан жерін, мерзімін сипаттаңыз...',
+      detailsPlaceholder: 'Жұмыс көлемін, орналасқан жерін, мерзімін және негізгі талаптарды сипаттаңыз...',
       sendBtn: 'Сұранысты жіберу',
-      responseNote: '48 жұмыс сағаты ішінде орындалу мүмкіндігін айтамыз.',
+      responseNote: '48 жұмыс сағаты ішінде орындау мүмкіндігі мен келесі қадамдар туралы жауап береміз.',
       successTitle: 'Сұраныс жіберілді!',
-      successDesc: 'Жоба мәліметтерін зерттеп, 48 сағат ішінде хабарласамыз.',
+      successDesc: 'Жоба мәліметтерін қарап шығып, 48 сағат ішінде хабарласамыз.',
       scopeOptions: [
         'Инженерлік желілер',
         'Жолдар мен теміржолдар',
@@ -918,7 +918,7 @@ export const translations = {
     },
     // Footer
     footer: {
-      description: '100% қазақстандық құрылыс компаниясы, бүкіл ел бойынша II санатты құрылыс-монтаждау жұмыстарына лицензиясы бар.',
+      description: 'Бүкіл ел бойынша II санатты құрылыс-монтаждау жұмыстарына лицензиясы бар 100% қазақстандық құрылыс компаниясы.',
       regOffice: 'Заңды мекенжайы',
       prodBase: 'Өндірістік база',
       services: 'Қызметтер',
@@ -941,7 +941,7 @@ export const translations = {
     splash: {
       chooseLanguage: 'Тілді таңдаңыз',
       continue: 'Жалғастыру',
-      changeAnytime: 'Бұл параметрді навигация жолағынан кез келген уақытта өзгертуге болады',
+      changeAnytime: 'Тілді навигация жолағынан кез келген уақытта өзгертуге болады',
     },
   },
 } as const;

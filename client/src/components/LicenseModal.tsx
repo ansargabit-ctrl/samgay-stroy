@@ -42,7 +42,7 @@ export default function LicenseModal({ children }: LicenseModalProps) {
 
   const rows = [
     [c.number, '15-GSL №001485-1'],
-    [c.company, 'ТОО «Samgau Stroy Group»'],
+    [c.company, 'ТОО «Samgau Stroy-Group»'],
     [c.bin, '090340019007'],
     [c.issued, c.issuedValue],
     [c.first, '13.10.2009'],

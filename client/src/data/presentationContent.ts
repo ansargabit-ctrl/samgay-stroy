@@ -60,7 +60,7 @@ export const SSG_KZ_ORNAMENT   = '/pptx-media/image3.png';
 export const SSG_HSE_DIAGRAM   = '/pptx-media/image21.png';
 
 export const companyHighlights = [
-  'Founded in 2009 as a 100% local Kazakhstan construction company.',
+  'Founded in 2009 as a 100% local Kazakhstani construction company.',
   'More than 100 employees across construction, production and site delivery.',
   'Category II license for all construction and installation works.',
   'Own construction and production base — Aktobe & Shymkent.',
@@ -158,7 +158,7 @@ export const presentationProjects: ProjectData[] = [
     locationRu: 'г. Павлодар',
     category: 'INDUSTRIAL',
     client: 'ТОО «Ертис гидрометаллургический комбинат» (ЕГМК)',
-    details: 'Hydrometallurgical plant under construction for processing gold-bearing concentrates. One of the largest investment projects in metallurgy of Kazakhstan using pressure oxidation (POX) technology.',
+    details: 'A hydrometallurgical plant under construction to process gold-bearing concentrates. One of the largest investment projects in Kazakhstan\'s metallurgy, using pressure oxidation (POX) technology.',
     detailsRu: 'ТОО «Ертис гидрометаллургический комбинат» (ЕГМК) — строящийся гидрометаллургический комбинат по переработке золотосодержащих концентратов. Это один из крупнейших инвестиционных проектов в металлургии Казахстана. На предприятии используется технология автоклавного окисления (POX), а после ввода в эксплуатацию планируется создать более 700 постоянных рабочих мест.',
     image: '/photos/egmk/hangar-4.jpeg',
     gallery: [
@@ -181,7 +181,7 @@ export const presentationProjects: ProjectData[] = [
       'Construction of reinforced concrete foundation structures and autoclave shop bases',
       'Mounting of heavy structural steel frames and technological equipment platforms',
       'Installation of high-pressure utility lines and chemical reagent piping',
-      'Creation of over 700 permanent jobs infrastructure upon commissioning',
+      'Infrastructure for more than 700 permanent jobs after commissioning',
     ],
     scopeRu: [
       'Строительство ангара: бетонное основание, монтаж металлокаркаса и обшивки',
@@ -317,8 +317,8 @@ export const presentationProjects: ProjectData[] = [
     locationRu: 'ГБШ, п. Бозой (Интергаз)',
     category: 'DRILLING',
     client: 'TOO Radzha LTD',
-    details: 'Drilling of six specialized wells with a diameter of 450 mm and depth of 63.2 m, along with installation of steel casings and PVC inner liners.',
-    detailsRu: 'Бурение шести специальных скважин диаметром 450 мм и глубиной 63.2 м с укладкой стальных опорных и ПВХ труб для ТОО Radzha LTD.',
+    details: 'Drilling of six specialized wells with a diameter of 450 mm and a depth of 63.2 m, including installation of steel casings and PVC inner liners.',
+    detailsRu: 'Бурение шести специальных скважин диаметром 450 мм и глубиной 63,2 м с установкой стальных обсадных и ПВХ-труб для ТОО Radzha LTD.',
     image: '/pptx-media/image19.jpeg',
     gallery: [
       '/pptx-media/image19.jpeg',
@@ -330,23 +330,23 @@ export const presentationProjects: ProjectData[] = [
       '/pptx-media/image16.jpg',
     ],
     scope: [
-      'Rotospeed drilling of 6 deep boreholes (450mm diameter, 63.2m depth)',
+      'Rotospeed drilling of 6 deep boreholes (450 mm in diameter, 63.2 m deep)',
       'Installation of heavy-wall steel casing pipes and PVC filter screens',
       'Grouting, gravel packing, and well yield pump testing',
     ],
     scopeRu: [
-      'Роторное бурение 6 глубоких скважин (диаметр 450 мм, глубина 63.2 м)',
+      'Роторное бурение 6 глубоких скважин (диаметр 450 мм, глубина 63,2 м)',
       'Монтаж толстостенных стальных обсадных труб и ПВХ фильтров',
       'Цементирование, обсыпка гравием и откачка для проверки дебита',
     ],
     specs: [
       { label: 'Number of Wells', value: '6 Wells' },
-      { label: 'Diameter / Depth', value: '450mm / 63.2m' },
+      { label: 'Diameter / Depth', value: '450 mm / 63.2 m' },
       { label: 'Liners', value: 'Steel & PVC' },
     ],
     specsRu: [
       { label: 'Количество скважин', value: '6 скважин' },
-      { label: 'Диаметр / Глубина', value: '450 мм / 63.2 м' },
+      { label: 'Диаметр / Глубина', value: '450 мм / 63,2 м' },
       { label: 'Обсадка', value: 'Сталь и ПВХ' },
     ],
   },
@@ -393,7 +393,7 @@ export const presentationProjects: ProjectData[] = [
     year: 2024,
     title: 'Chemical Water Treatment Building Overhaul',
     titleRu: 'Капитальный ремонт корпуса ХВО Актюбинской ТЭЦ',
-    location: 'Aktobe TPP Power Plant',
+    location: 'Aktobe Thermal Power Plant',
     locationRu: 'Актюбинская ТЭЦ',
     category: 'INDUSTRIAL',
     client: 'Aktobe TPP',
@@ -404,7 +404,7 @@ export const presentationProjects: ProjectData[] = [
       '/pptx-media/image18.jpg',
     ],
     scope: [
-      'Structural rehabilitation of concrete walls, acid-resistant floor coatings',
+      'Structural repair of concrete walls and acid-resistant floor coatings',
       'Replacement of process chemical supply pipelines and demineralizer tanks',
       'Roof waterproofing and HVAC system overhaul for chemical safety',
     ],
@@ -446,18 +446,18 @@ export const presentationProjects: ProjectData[] = [
     ],
     scopeRu: [
       'Разработка траншей и укрепление откосов для магистралей ПНД и стальных труб',
-      'Монтаж смотровых колодцев, гасителей и узлов учета воды',
+      'Монтаж смотровых колодцев, камер задвижек и узлов учёта воды',
       'Обратная засыпка, уплотнение грунта и восстановление благоустройства',
     ],
     specs: [
       { label: 'Pipe Material', value: 'HDPE PE100 / Steel' },
       { label: 'Trench Depth', value: 'Up to 3.5 meters' },
-      { label: 'Testing', value: 'Hydraulic Pressure Passed' },
+      { label: 'Testing', value: 'Hydraulic pressure test passed' },
     ],
     specsRu: [
       { label: 'Материал труб', value: 'ПНД PE100 / Сталь' },
-      { label: 'Глубина траншей', value: 'До 3.5 метров' },
-      { label: 'Испытания', value: 'Гидравлика успешно сдана' },
+      { label: 'Глубина траншей', value: 'До 3,5 метра' },
+      { label: 'Испытания', value: 'Гидравлические испытания пройдены' },
     ],
   },
   {
@@ -482,7 +482,7 @@ export const presentationProjects: ProjectData[] = [
     ],
     scopeRu: [
       'Демонтаж поврежденного нагревательного змеевика и футеровки',
-      'Изготовление и высокое качество сварки змеевика из котельной стали',
+      'Изготовление и качественная сварка змеевика из котельной стали',
       'Сборка, теплоизоляция и восстановление футеровки топки',
     ],
     specs: [
@@ -504,9 +504,9 @@ export const presentationProjects: ProjectData[] = [
     location: 'Aktobe city center',
     locationRu: 'Центральные районы г. Актобе',
     category: 'WELDING',
-    client: 'Akimat of Aktobe city',
+    client: 'Akimat of Aktobe',
     details: 'Specialized certified welding and mechanical installation services for the Aktobe municipal heating and water infrastructure program.',
-    detailsRu: 'Специализированные аттестованные сварочные и механомонтажные работы по программе модернизации тепловых и водопроводных сетей Акимата города Актобе.',
+    detailsRu: 'Специализированные аттестованные сварочные и механомонтажные работы по программе модернизации тепловых и водопроводных сетей акимата города Актобе.',
     image: '/assets/ssg/heating-pipe-welding-drawing.svg',
     gallery: [
       '/assets/ssg/heating-pipe-welding-drawing.svg',
@@ -522,9 +522,9 @@ export const presentationProjects: ProjectData[] = [
       'Опрессовка и оперативное благоустройство проезжей части',
     ],
     specs: [
-      { label: 'Client', value: 'Akimat of Aktobe City' },
+      { label: 'Client', value: 'Akimat of Aktobe' },
       { label: 'Welding Cert', value: 'Category II Certified Welders' },
-      { label: 'Turnaround', value: 'Under Schedule' },
+      { label: 'Turnaround', value: 'On schedule' },
     ],
     specsRu: [
       { label: 'Заказчик', value: 'Акимат г. Актобе' },

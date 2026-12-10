@@ -104,7 +104,7 @@ export default function ProjectDrawer({ project, onClose }: ProjectDrawerProps) 
               {/* Description */}
               <div className="space-y-2">
                 <h3 className="text-xs font-mono font-bold text-zinc-400 uppercase tracking-wider">
-                  {lang === 'ru' ? 'Описание Объекта' : lang === 'kk' ? 'Нысанның сипаттамасы' : 'Project Scope & Overview'}
+                  {lang === 'ru' ? 'Описание объекта' : lang === 'kk' ? 'Нысанның сипаттамасы' : 'Project Scope & Overview'}
                 </h3>
                 <p className="text-sm text-zinc-300 leading-relaxed bg-[#1a2740]/40 p-4 rounded-xl border border-zinc-800/80">
                   {project.details}
@@ -115,7 +115,7 @@ export default function ProjectDrawer({ project, onClose }: ProjectDrawerProps) 
               <div className="space-y-3">
                 <h3 className="text-xs font-mono font-bold text-zinc-400 uppercase tracking-wider flex items-center gap-2">
                   <HardHat size={14} className="text-[var(--ember)]" />
-                  <span>{lang === 'ru' ? 'Задействованная Техника' : lang === 'kk' ? 'Пайдаланылған техника' : 'Machinery Deployed'}</span>
+                  <span>{lang === 'ru' ? 'Задействованная техника' : lang === 'kk' ? 'Пайдаланылған техника' : 'Machinery Deployed'}</span>
                 </h3>
                 <div className="grid grid-cols-2 gap-2">
                   {(

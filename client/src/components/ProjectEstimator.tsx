@@ -23,29 +23,29 @@ export default function ProjectEstimator({ compact = false, onComplete }: Projec
     {
       id: 'engineering',
       icon: HardHat,
-      title: lang === 'ru' ? 'Инженерные сети и Мониторинг' : lang === 'kk' ? 'Инженерлік желілер' : 'Engineering & Networks',
+      title: lang === 'ru' ? 'Инженерные сети и мониторинг' : lang === 'kk' ? 'Инженерлік желілер' : 'Engineering & Networks',
       desc: lang === 'ru' ? 'Бурение, ГНБ, прокладка газопроводов, кабелей' : lang === 'kk' ? 'Бұрғылау, ГНБ, газ құбырын жүргізу' : 'Drilling, HDD, gas pipelines, utility trunking',
       multiplier: 12000,
     },
     {
       id: 'civil',
       icon: Building2,
-      title: lang === 'ru' ? 'Промышленное & Гражданское Строительство' : lang === 'kk' ? 'Өнеркәсіптік құрылыс' : 'Civil & Industrial Construction',
+      title: lang === 'ru' ? 'Промышленное и гражданское строительство' : lang === 'kk' ? 'Өнеркәсіптік құрылыс' : 'Civil & Industrial Construction',
       desc: lang === 'ru' ? 'Бетонирование, металлоконструкции, цеха' : lang === 'kk' ? 'Бетондау, металл конструкциялар' : 'Concrete structures, industrial complexes',
       multiplier: 25000,
     },
     {
       id: 'earthwork',
       icon: Pickaxe,
-      title: lang === 'ru' ? 'Земляные работы & Инфраструктура' : lang === 'kk' ? 'Жер жұмыстары' : 'Earthworks & Infrastructure',
+      title: lang === 'ru' ? 'Земляные работы и инфраструктура' : lang === 'kk' ? 'Жер жұмыстары' : 'Earthworks & Infrastructure',
       desc: lang === 'ru' ? 'Разработка котлованов, дорожные сети' : lang === 'kk' ? 'Шұңқырлар, жол желілері' : 'Excavation, grading, road networks',
       multiplier: 8000,
     },
     {
       id: 'turnkey',
       icon: Compass,
-      title: lang === 'ru' ? 'Проектирование "Под Ключ" (EPC)' : lang === 'kk' ? 'Дайын жоба (EPC)' : 'Turnkey Design-Build (EPC)',
-      desc: lang === 'ru' ? 'Полный цикл: от изысканий до сдачи государству' : lang === 'kk' ? 'Толық цикл: зерттеуден тапсыруға дейін' : 'Complete cycle: surveys to commissioning',
+      title: lang === 'ru' ? 'Проектирование «под ключ» (EPC)' : lang === 'kk' ? 'Дайын жоба (EPC)' : 'Turnkey Design-Build (EPC)',
+      desc: lang === 'ru' ? 'Полный цикл: от изысканий до сдачи государству' : lang === 'kk' ? 'Толық цикл: зерттеуден тапсыруға дейін' : 'Complete cycle, from surveys to commissioning',
       multiplier: 35000,
     },
   ];
@@ -66,10 +66,10 @@ export default function ProjectEstimator({ compact = false, onComplete }: Projec
         <div className="mb-8 text-center max-w-2xl mx-auto">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[var(--ember)]/10 border border-[var(--ember)]/30 text-[var(--ember)] text-xs font-mono font-bold tracking-widest uppercase mb-3">
             <Sparkles size={14} />
-            <span>{lang === 'ru' ? 'Интерактивный Калькулятор' : lang === 'kk' ? 'Интерактивті Калькулятор' : 'Interactive Estimator'}</span>
+            <span>{lang === 'ru' ? 'Интерактивный калькулятор' : lang === 'kk' ? 'Интерактивті калькулятор' : 'Interactive Estimator'}</span>
           </div>
           <h2 className="text-3xl md:text-4xl font-bold font-display text-white" style={{ fontFamily: 'inherit' }}>
-            {lang === 'ru' ? 'Расчитайте ориентировочный объем и стоимость' : lang === 'kk' ? 'Құны мен көлемін есептеңіз' : 'Estimate Project Scope & Investment'}
+            {lang === 'ru' ? 'Рассчитайте ориентировочный объём и стоимость' : lang === 'kk' ? 'Құны мен көлемін есептеңіз' : 'Estimate Project Scope & Investment'}
           </h2>
           <p className="text-zinc-400 text-sm mt-2">
             {lang === 'ru' ? 'Выберите тип работ и параметры объекта для получения предварительной оценки' : lang === 'kk' ? 'Нысан параметрлерін таңдаңыз' : 'Select parameters to calculate preliminary scope and budget'}
@@ -98,11 +98,11 @@ export default function ProjectEstimator({ compact = false, onComplete }: Projec
             <CheckCircle2 size={36} />
           </div>
           <h3 className="text-2xl font-bold text-white font-display" style={{ fontFamily: 'inherit' }}>
-            {lang === 'ru' ? 'Заявка Успешно Отправлена!' : lang === 'kk' ? 'Өтінім Сәтті Жіберілді!' : 'Proposal Request Submitted!'}
+            {lang === 'ru' ? 'Заявка успешно отправлена!' : lang === 'kk' ? 'Өтінім сәтті жіберілді!' : 'Proposal Request Submitted!'}
           </h3>
           <p className="text-zinc-400 text-sm max-w-md mx-auto">
             {lang === 'ru'
-              ? 'Наши инженеры изучат параметры вашего объекта и свяжутся с вами в течение 30 минут с КП.'
+              ? 'Наши инженеры изучат параметры вашего объекта, свяжутся с вами в течение 30 минут и направят КП.'
               : lang === 'kk'
               ? 'Біздің инженерлер 30 минут ішінде сізбен хабарласады.'
               : 'Our chief engineers will review your parameters and respond with a formal commercial offer within 30 minutes.'}
@@ -113,7 +113,7 @@ export default function ProjectEstimator({ compact = false, onComplete }: Projec
           {step === 1 && (
             <motion.div key="step1" initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -20 }} className="space-y-4">
               <h3 className="text-sm font-mono font-bold text-zinc-300 uppercase tracking-wider mb-3">
-                1. {lang === 'ru' ? 'Выберите Вид Работ' : lang === 'kk' ? 'Жұмыс түрін таңдаңыз' : 'Select Service Category'}
+                1. {lang === 'ru' ? 'Выберите вид работ' : lang === 'kk' ? 'Жұмыс түрін таңдаңыз' : 'Select Service Category'}
               </h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 {categories.map((cat) => {
@@ -162,7 +162,7 @@ export default function ProjectEstimator({ compact = false, onComplete }: Projec
           {step === 2 && (
             <motion.div key="step2" initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -20 }} className="space-y-6">
               <h3 className="text-sm font-mono font-bold text-zinc-300 uppercase tracking-wider mb-2">
-                2. {lang === 'ru' ? 'Параметры и Масштаб Объекта' : lang === 'kk' ? 'Нысан масштабтары' : 'Site Scale & Timeline'}
+                2. {lang === 'ru' ? 'Параметры и масштаб объекта' : lang === 'kk' ? 'Нысан масштабтары' : 'Site Scale & Timeline'}
               </h3>
 
               {/* Area Slider */}
@@ -189,7 +189,7 @@ export default function ProjectEstimator({ compact = false, onComplete }: Projec
 
               {/* Region Selection */}
               <div className="space-y-2">
-                <label className="text-xs font-mono text-zinc-400">{lang === 'ru' ? 'Локация Объекта' : lang === 'kk' ? 'Нысанның орны' : 'Project Location'}</label>
+                <label className="text-xs font-mono text-zinc-400">{lang === 'ru' ? 'Местоположение объекта' : lang === 'kk' ? 'Нысанның орны' : 'Project Location'}</label>
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
                   {[
                     { id: 'astana', label: 'Астана (Astana)' },
@@ -213,7 +213,7 @@ export default function ProjectEstimator({ compact = false, onComplete }: Projec
 
               {/* Urgency */}
               <div className="space-y-2">
-                <label className="text-xs font-mono text-zinc-400">{lang === 'ru' ? 'Срочность Реализации' : lang === 'kk' ? 'Орындау мерзімі' : 'Execution Urgency'}</label>
+                <label className="text-xs font-mono text-zinc-400">{lang === 'ru' ? 'Срочность реализации' : lang === 'kk' ? 'Орындау мерзімі' : 'Execution Urgency'}</label>
                 <div className="grid grid-cols-2 gap-2">
                   <button
                     type="button"
@@ -250,7 +250,7 @@ export default function ProjectEstimator({ compact = false, onComplete }: Projec
                   onClick={() => setStep(3)}
                   className="px-6 py-2.5 rounded-xl bg-[var(--ember)] text-white font-mono text-xs font-bold tracking-wider flex items-center gap-2 hover:brightness-110 transition-all"
                 >
-                  <span>{lang === 'ru' ? 'Получить Расчет' : lang === 'kk' ? 'Есеп алу' : 'Calculate Estimate'}</span>
+                  <span>{lang === 'ru' ? 'Получить расчёт' : lang === 'kk' ? 'Есеп алу' : 'Calculate Estimate'}</span>
                   <ArrowRight size={14} />
                 </button>
               </div>
@@ -262,26 +262,26 @@ export default function ProjectEstimator({ compact = false, onComplete }: Projec
               {/* Result Banner */}
               <div className="p-5 rounded-2xl bg-gradient-to-br from-zinc-900 to-zinc-950 border border-[var(--ember)]/40 relative overflow-hidden">
                 <div className="text-xs font-mono text-zinc-400 uppercase tracking-wider mb-1">
-                  {lang === 'ru' ? 'Подготовка Предложения' : lang === 'kk' ? 'Ұсыныс дайындалуда' : 'Scope Review Ready'}
+                  {lang === 'ru' ? 'Подготовка предложения' : lang === 'kk' ? 'Ұсыныс дайындалуда' : 'Scope Review Ready'}
                 </div>
                 <div className="text-xl md:text-2xl font-bold font-display text-white" style={{ fontFamily: 'inherit' }}>
-                  {lang === 'ru' ? 'Оставьте контактные данные для официального КП' : lang === 'kk' ? 'Ресми КП үшін контакт ақпаратын қалдырыңыз' : 'Share your details to receive the formal commercial offer'}
+                  {lang === 'ru' ? 'Оставьте контактные данные для официального КП' : lang === 'kk' ? 'Ресми коммерциялық ұсыныс алу үшін байланыс деректеріңізді қалдырыңыз' : 'Share your details to receive the formal commercial offer'}
                 </div>
                 <div className="text-[11px] font-mono text-zinc-400 mt-2">
-                  * {lang === 'ru' ? 'Точная смета формируется после изучения ТЗ и геодезии.' : lang === 'kk' ? 'Нақты смета ТЗ негізінде есептеледі.' : 'Final quotation provided upon review of technical drawings.'}
+                  * {lang === 'ru' ? 'Точная смета формируется после изучения ТЗ и геодезии.' : lang === 'kk' ? 'Нақты смета техникалық тапсырма негізінде есептеледі.' : 'The final quotation is provided after we review the technical drawings.'}
                 </div>
               </div>
 
               {/* Form */}
               <form onSubmit={handleSubmit} className="space-y-4">
                 <h4 className="text-xs font-mono font-bold text-zinc-300 uppercase tracking-wider">
-                  {lang === 'ru' ? 'Отправить запрос на официальное коммерческое предложение:' : lang === 'kk' ? 'Коммерциялық ұсынысқа өтінім:' : 'Request official technical quotation:'}
+                  {lang === 'ru' ? 'Отправить запрос на официальное коммерческое предложение:' : lang === 'kk' ? 'Коммерциялық ұсынысқа өтінім:' : 'Request an official technical quotation:'}
                 </h4>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <input
                     type="text"
                     required
-                    placeholder={lang === 'ru' ? 'Ваше Имя / Организация' : lang === 'kk' ? 'Атыңыз / Ұйым' : 'Your Name / Company'}
+                    placeholder={lang === 'ru' ? 'Ваше имя / организация' : lang === 'kk' ? 'Атыңыз / Ұйым' : 'Your Name / Company'}
                     value={contactName}
                     onChange={(e) => setContactName(e.target.value)}
                     className="w-full px-4 py-2.5 rounded-xl bg-[#1a2740] border border-zinc-800 text-sm text-white placeholder:text-zinc-500 focus:outline-none focus:border-[var(--ember)]"
