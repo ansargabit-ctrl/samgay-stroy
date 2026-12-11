@@ -459,41 +459,5 @@ export const presentationProjects: ProjectData[] = [
       { label: 'Контроль швов', value: '100% УЗК / РК' },
     ],
   },
-  {
-    id: 'SSG.2022-AKIMAT',
-    year: 2022,
-    title: 'Aktobe City Infrastructure Welding Works',
-    titleRu: 'Сварочные работы на инфраструктуре г. Актобе',
-    location: 'Aktobe city center',
-    locationRu: 'Центральные районы г. Актобе',
-    category: 'WELDING',
-    client: 'Akimat of Aktobe',
-    details: 'Specialized certified welding and mechanical installation services for the Aktobe municipal heating and water infrastructure program.',
-    detailsRu: 'Специализированные аттестованные сварочные и механомонтажные работы по программе модернизации тепловых и водопроводных сетей акимата города Актобе.',
-    image: '/assets/ssg/heating-pipe-welding-drawing.svg',
-    gallery: [
-      '/assets/ssg/heating-pipe-welding-drawing.svg',
-    ],
-    scope: [
-      'On-site certified arc welding for municipal heating pipelines',
-      'Emergency replacement of degraded pipe joints and expansion loops',
-      'Pressure testing and rapid reopening of municipal roadways',
-    ],
-    scopeRu: [
-      'Аттестованная электродуговая сварка магистралей теплоснабжения',
-      'Замена аварийных участков трубопроводов и компенсаторов',
-      'Опрессовка и оперативное благоустройство проезжей части',
-    ],
-    specs: [
-      { label: 'Client', value: 'Akimat of Aktobe' },
-      { label: 'Welding Cert', value: 'Category II Certified Welders' },
-      { label: 'Turnaround', value: 'On schedule' },
-    ],
-    specsRu: [
-      { label: 'Заказчик', value: 'Акимат г. Актобе' },
-      { label: 'Аттестация', value: 'Сварщики II категории НАКС/РК' },
-      { label: 'Сроки', value: 'Согласованный график' },
-    ],
-  },
 ];
 

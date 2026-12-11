@@ -145,7 +145,7 @@ export const translations = {
     // Projects page
     projects: {
       hero: 'Built by Samgau',
-      heroSub: 'Eight major industrial and engineering projects across Kazakhstan: a hydrometallurgical complex, a hydrogen production unit, pipeline networks, drilling rigs and mechanical overhauls.',
+      heroSub: 'Seven major industrial and engineering projects across Kazakhstan: a hydrometallurgical complex, a hydrogen production unit, pipeline networks, drilling rigs and mechanical overhauls.',
       chronicle: 'Project Chronicle',
       stories: 'Projects',
       scrollExplore: 'Scroll to explore',
@@ -178,7 +178,6 @@ export const translations = {
         MECHANICAL: 'Mechanical Works',
         DRILLING: 'Drilling & Boring',
         GAS: 'Gas Infrastructure',
-        WELDING: 'Welding Works',
         INDUSTRIAL: 'Industrial Overhaul',
       },
     },
@@ -456,7 +455,7 @@ export const translations = {
     // Projects
     projects: {
       hero: 'Построено Самгау',
-      heroSub: 'Восемь крупных промышленных и инженерных объектов по всему Казахстану: гидрометаллургический комбинат, установка производства водорода, трубопроводные сети, буровые комплексы и капитальный ремонт.',
+      heroSub: 'Семь крупных промышленных и инженерных объектов по всему Казахстану: гидрометаллургический комбинат, установка производства водорода, трубопроводные сети, буровые комплексы и капитальный ремонт.',
       chronicle: 'Хроника проектов',
       stories: 'Объектов',
       scrollExplore: 'Прокрутите для просмотра',
@@ -489,7 +488,6 @@ export const translations = {
         MECHANICAL: 'Механомонтаж',
         DRILLING: 'Буровые работы',
         GAS: 'Газовая инфраст-ра',
-        WELDING: 'Сварочные работы',
         INDUSTRIAL: 'Промстроительство',
       },
     },
@@ -765,7 +763,7 @@ export const translations = {
     // Projects
     projects: {
       hero: 'Самғау салған нысандар',
-      heroSub: 'Қазақстан бойынша сегіз ірі өнеркәсіптік және инженерлік нысан: гидрометаллургиялық кешен, сутегі өндіру қондырғысы, құбыр желілері, бұрғылау кешендері және күрделі жөндеу.',
+      heroSub: 'Қазақстан бойынша жеті ірі өнеркәсіптік және инженерлік нысан: гидрометаллургиялық кешен, сутегі өндіру қондырғысы, құбыр желілері, бұрғылау кешендері және күрделі жөндеу.',
       chronicle: 'Жобалар жылнамасы',
       stories: 'Нысандар',
       scrollExplore: 'Қарау үшін айналдырыңыз',
@@ -798,7 +796,6 @@ export const translations = {
         MECHANICAL: 'Механикалық монтаж',
         DRILLING: 'Бұрғылау жұмыстары',
         GAS: 'Газ инфрақұрылымы',
-        WELDING: 'Дәнекерлеу жұмыстары',
         INDUSTRIAL: 'Өнеркәсіптік құрылыс',
       },
     },

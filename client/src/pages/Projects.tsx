@@ -6,8 +6,8 @@ import Footer from '@/components/Footer';
 import { useLang } from '@/context/LanguageContext';
 import { presentationProjects, ssgSitePhotos, getLocalizedProject } from '@/data/presentationContent';
 
-type CatKey = 'PIPELINES' | 'MECHANICAL' | 'DRILLING' | 'GAS' | 'WELDING' | 'INDUSTRIAL';
-const CATS: CatKey[] = ['INDUSTRIAL', 'GAS', 'MECHANICAL', 'PIPELINES', 'DRILLING', 'WELDING'];
+type CatKey = 'PIPELINES' | 'MECHANICAL' | 'DRILLING' | 'GAS' | 'INDUSTRIAL';
+const CATS: CatKey[] = ['INDUSTRIAL', 'GAS', 'MECHANICAL', 'PIPELINES', 'DRILLING'];
 
 export default function Projects() {
   const { t, lang } = useLang();
