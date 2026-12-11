@@ -12,7 +12,7 @@ type SiteKey = keyof typeof KZ_POINTS;
 const SITES: { key: SiteKey; en: string; ru: string; ids: string[]; officeEn?: string; officeRu?: string; labelSide: 'left' | 'right' }[] = [
   {
     key: 'aktobe', en: 'Aktobe region', ru: 'Актюбинская область', labelSide: 'right',
-    ids: ['SSG.2023-WDC', 'SSG.2024-TPP', 'SSG.2022-KTGA', 'SSG.2022-AKIMAT', 'SSG.2022-RADZHA', 'SSG.2022-KMK', 'SSG.2021-BOZOY'],
+    ids: ['SSG.2024-TPP', 'SSG.2022-KTGA', 'SSG.2022-AKIMAT', 'SSG.2022-RADZHA', 'SSG.2022-KMK', 'SSG.2021-BOZOY'],
     officeEn: 'Registered office', officeRu: 'Юридический адрес',
   },
   { key: 'pavlodar', en: 'Pavlodar', ru: 'Павлодар', labelSide: 'left', ids: ['SSG.2023-HPU', 'SSG.2024-EHMK'] },

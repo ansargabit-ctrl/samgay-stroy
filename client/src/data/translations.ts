@@ -145,7 +145,7 @@ export const translations = {
     // Projects page
     projects: {
       hero: 'Built by Samgau',
-      heroSub: 'Nine major industrial and engineering projects across Kazakhstan: a hydrometallurgical complex, a hydrogen production unit, pipeline networks, drilling rigs and mechanical overhauls.',
+      heroSub: 'Eight major industrial and engineering projects across Kazakhstan: a hydrometallurgical complex, a hydrogen production unit, pipeline networks, drilling rigs and mechanical overhauls.',
       chronicle: 'Project Chronicle',
       stories: 'Projects',
       scrollExplore: 'Scroll to explore',
@@ -211,7 +211,7 @@ export const translations = {
       timelineData: [
         { label: 'Company Founded in Aktobe', desc: 'TOO Samgau Stroy-Group established as a 100% local Kazakhstani construction company. Category II license first issued 13.10.2009.' },
         { label: 'Bozoy Compressor Station Pipeline', desc: 'Delivered water pipeline works for the reconstruction of the Bozoy compressor station for TOO DO KNISG.' },
-        { label: 'Multi-Client Expansion (KMK, Air Liquide, WDC, MIMAS)', desc: 'Expanded operations into major industrial projects, gas infrastructure, track heater overhauls, deep drilling, and underground utility networks.' },
+        { label: 'Multi-Client Expansion (KMK, Air Liquide, MIMAS)', desc: 'Expanded operations into major industrial projects, gas infrastructure, track heater overhauls, deep drilling, and underground utility networks.' },
         { label: 'License Renewed · EHMK & Aktobe TPP Overhauls', desc: 'License reissued as 15-GSL №001485-1 (Category II). Construction at the Yertis Hydrometallurgical Plant (EHMK) and the overhaul of the chemical water treatment building at Aktobe TPP.' }
       ]
     },
@@ -456,7 +456,7 @@ export const translations = {
     // Projects
     projects: {
       hero: 'Построено Самгау',
-      heroSub: 'Девять крупных промышленных и инженерных объектов по всему Казахстану: гидрометаллургический комбинат, установка производства водорода, трубопроводные сети, буровые комплексы и капитальный ремонт.',
+      heroSub: 'Восемь крупных промышленных и инженерных объектов по всему Казахстану: гидрометаллургический комбинат, установка производства водорода, трубопроводные сети, буровые комплексы и капитальный ремонт.',
       chronicle: 'Хроника проектов',
       stories: 'Объектов',
       scrollExplore: 'Прокрутите для просмотра',
@@ -522,7 +522,7 @@ export const translations = {
       timelineData: [
         { label: 'Основание компании в Актобе', desc: 'Образование ТОО «Samgau Stroy-Group» как 100% казахстанской строительной компании. Первичное получение лицензии II категории 13.10.2009.' },
         { label: 'Водовод на КС «Бозой»', desc: 'Выполнение строительно-монтажных работ по водоводу для реконструкции компрессорной станции «Бозой» (ТОО «ДО КНИСГ»).' },
-        { label: 'Расширение портфеля (КМК Мунай, Air Liquide, WDC, Мимаш)', desc: 'Реализация крупных промышленных проектов, объектов газоснабжения, капремонта подогревателей нефти, бурения скважин и наружных сетей.' },
+        { label: 'Расширение портфеля (КМК Мунай, Air Liquide, Мимаш)', desc: 'Реализация крупных промышленных проектов, объектов газоснабжения, капремонта подогревателей нефти, бурения скважин и наружных сетей.' },
         { label: 'Переоформление лицензии · ЕГМК и Актюбинская ТЭЦ', desc: 'Обновление лицензии 15-ГСЛ №001485-1 (II категория). Строительные работы на Ертисском гидрометаллургическом комбинате и капремонт корпуса ХВО на Актюбинской ТЭЦ.' }
       ]
     },
@@ -765,7 +765,7 @@ export const translations = {
     // Projects
     projects: {
       hero: 'Самғау салған нысандар',
-      heroSub: 'Қазақстан бойынша тоғыз ірі өнеркәсіптік және инженерлік нысан: гидрометаллургиялық кешен, сутегі өндіру қондырғысы, құбыр желілері, бұрғылау кешендері және күрделі жөндеу.',
+      heroSub: 'Қазақстан бойынша сегіз ірі өнеркәсіптік және инженерлік нысан: гидрометаллургиялық кешен, сутегі өндіру қондырғысы, құбыр желілері, бұрғылау кешендері және күрделі жөндеу.',
       chronicle: 'Жобалар жылнамасы',
       stories: 'Нысандар',
       scrollExplore: 'Қарау үшін айналдырыңыз',
